@@ -10,6 +10,8 @@ app.use(express.json())
 app.use(express.urlencoded({extended: false}))
 
 app.use('/api',require('./routes/router_auth'))
+app.use('/api',require('./routes/router_judge'))
+app.use('/api',require('./routes/router_candidate'))
 
 app.listen(process.env.PORT,()=>{
     console.log(`Server Started At Port ${process.env.PORT}`)
