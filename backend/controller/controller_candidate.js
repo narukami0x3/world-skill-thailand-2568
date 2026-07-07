@@ -18,6 +18,7 @@ exports.gettask = async (req,res) => {
         if(!result) return res.status(401).json({success: false , message: "task falied"})
         return res.status(200).json({success: true,message:"success",data: result})
     } catch (error) {
+        console.log(error)
        return res.status(400).json({success: false,message:"task falied"})
     }
 }
@@ -30,6 +31,7 @@ exports.getmysubmission = async (req,res) => {
         if(!result) return res.status(401).json({success: false , message: "mysubmission falied"})
         return res.status(200).json({success: true,message:"success",data: result})
     } catch (error) {
+        console.log(error)
        return res.status(400).json({success: false,message:"mysubmission falied"})
     }
 }

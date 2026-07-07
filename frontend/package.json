@@ -5,6 +5,7 @@
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
+    "start": "npm run dev -- --host",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
@@ -12,6 +13,7 @@
   "dependencies": {
     "@pinia/nuxt": "^0.11.3",
     "axios": "^1.18.1",
+    "bootstrap": "^5.3.8",
     "jwt-decode": "^4.0.0",
     "nuxt": "^4.4.8",
     "pinia": "^3.0.4",

@@ -10,4 +10,4 @@ router.put('/my-submission',iscandidate,ctrl.updatesubmission)
 router.get('/my-submission',iscandidate,ctrl.getmysubmission)
 router.get('/my-result',iscandidate,ctrl.getresult)
 
-module.exports = router;
+module.exports = router;    

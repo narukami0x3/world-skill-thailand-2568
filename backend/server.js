@@ -11,6 +11,7 @@ app.use(express.urlencoded({extended: false}))
 
 app.use('/api',require('./routes/router_auth'))
 app.use('/api',require('./routes/router_judge'))
+app.use('/api',require('./routes/router_manager'))
 app.use('/api',require('./routes/router_candidate'))
 
 app.listen(process.env.PORT,()=>{

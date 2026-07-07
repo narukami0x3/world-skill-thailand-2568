@@ -17,7 +17,7 @@ async function gettask() {
     try {
         const row = await pool.getConnection()
         try {
-            const row = await conn.query("select * from task")
+            const row = await conn.query("select * from tasks")
             return row || null
         } finally {
             conn.release()            
@@ -32,7 +32,7 @@ async function getmySubmission(id) {
     try {
         const row = await pool.getConnection()
         try {
-            const row = await conn.query("SELECT * FROM submisstions WHERE candidate_id = ?")
+            const row = await conn.query("SELECT * FROM submissions WHERE candidate_id = ?",[id])
             return row || null
         } finally {
             conn.release()            
@@ -119,4 +119,4 @@ async function getresult(id) {
     }
 }
 
-module.exports = {getconfig,getresult,checksession,updateSubmission,createsubmision,getmySubmission,checksubmission}
+module.exports = {getconfig,gettask,getresult,checksession,updateSubmission,createsubmision,getmySubmission,checksubmission}
